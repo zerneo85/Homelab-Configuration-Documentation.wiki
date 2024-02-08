@@ -20,58 +20,42 @@
 - Note the WAN and LAN IP addresses and subnet masks.
 
 ## Interfaces Configuration
-
-'''mermaid
-graph TD;
-
-subgraph WAN_VLAN_300
-  A[WAN]
-  style A fill:#79b8ff,stroke:#005dad,stroke-width:2px;
-end
-
-subgraph LAN
-  B[LAN]
-  style B fill:#c2e0c6,stroke:#4d8c4a,stroke-width:2px;
-end
-
-subgraph Home_VLAN_10
-  C[Home]
-  style C fill:#ffd699,stroke:#e88e00,stroke-width:2px;
-end
-
-subgraph IoT_VLAN_20
-  D[IoT]
-  style D fill:#ffcc66,stroke:#e07e00,stroke-width:2px;
-end
-
-subgraph MGT_VLAN_30
-  E[MGT]
-  style E fill:#ff9999,stroke:#e74c3c,stroke-width:2px;
-end
-
-subgraph Guest_VLAN_40
-  F[Guest]
-  style F fill:#ffb366,stroke:#e07e00,stroke-width:2px;
-end
-
-subgraph VPN_VLAN_50
-  G[VPN]
-  style G fill:#ff6666,stroke:#e74c3c,stroke-width:2px;
-end
-
-subgraph WAN_VPN
-  H[WAN_VPN]
-  style H fill:#b3b3b3,stroke:#666666,stroke-width:2px;
-end
-
-A -->|VLAN 300| B;
-B -->|Untagged| C;
-B -->|VLAN 10| D;
-B -->|VLAN 20| E;
-B -->|VLAN 30| F;
-B -->|VLAN 40| G;
-G -->|VLAN 50| H;
-'''
+- WAN
+  - VLAN 300
+  - Subnet:
+- LAN
+  - Untagged
+  - Subnet: 10.100.1.0/24
+  - Gateway: 10.100.1.1
+  - DNS: 10.100.1.3
+- Home
+  - VLAN 10 
+  - Subnet: 10.10.1.0/24
+  - Gateway: 10.10.1.1
+  - DNS: 10.10.1.3
+- IoT
+  - VLAN 20
+  - Subnet: 10.20.1.0/24
+  - Gateway: 10.20.1.1
+  - DNS: 10.20.1.3
+- MGT
+  - VLAN 30
+  - Subnet: 10.30.1.0/24
+  - Gateway: 10.30.1.1
+  - DNS: 10.30.1.3
+- Guest
+  - VLAN 40
+  - Subnet: 10.40.1.0/24
+  - Gateway: 10.40.1.1
+  - DNS: 10.40.1.3
+- VPN
+  - VLAN 50
+  - Subnet: 10.50.1.0/24
+  - Gateway: 10.50.1.1
+  - DNS: 10.50.1.3
+- WAN_VPN
+  - Subnet: 10.100.1.0/24
+  - Gateway: 10.100.1.1
 
 
 ## Firewall Rules

@@ -21,31 +21,21 @@
 
 ## Interfaces Configuration
 
-[WAN_VLAN_300]
-| Subnet: VLAN 300
-|
-[LAN]
-| Subnet: 10.100.1.0/24
-| Untagged
-[Home_VLAN_10]
-| Subnet: 10.10.1.0/24
-| Tagged
-[IoT_VLAN_20]
-| Subnet: 10.20.1.0/24
-| Tagged
-[MGT_VLAN_30]
-| Subnet: 10.30.1.0/24
-| Tagged
-[Guest_VLAN_40]
-| Subnet: 10.40.1.0/24
-| Tagged
-[VPN_VLAN_50]
-| Subnet: 10.50.1.0/24
-| Tagged
-[WAN_VPN]
-| Subnet: 10.6.1.0/24
-| Tagged
+[WAN_VLAN_300]        [LAN]
+    | Subnet: VLAN 300     | Subnet: 10.100.1.0/24 (Untagged)
+    |                      |
 
+[Home_VLAN_10]        [IoT_VLAN_20]
+    | Subnet: 10.10.1.0/24  | Subnet: 10.20.1.0/24
+    | Tagged                | Tagged
+
+[MGT_VLAN_30]        [Guest_VLAN_40]
+    | Subnet: 10.30.1.0/24  | Subnet: 10.40.1.0/24
+    | Tagged                | Tagged
+
+[VPN_VLAN_50]        [WAN_VPN]
+    | Subnet: 10.50.1.0/24  | Subnet: 10.6.1.0/24
+    | Tagged                | Tagged
 
 ## Firewall Rules
 

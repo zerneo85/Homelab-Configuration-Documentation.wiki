@@ -20,6 +20,37 @@
 - Note the WAN and LAN IP addresses and subnet masks.
 
 ## Interfaces Configuration
+           [WAN]
+       ---------
+      |         |
+      | Subnet: |
+      |  Public |
+      |         |
+      ---------
+        |
+        |
+[WAN_VLAN_300]
+      | Subnet: VLAN 300
+      |
+ [LAN] ---------------
+      | Subnet: Internal
+      |
+[Home_VLAN_10]
+      | Subnet: 192.168.10.0/24
+      |
+[IoT_VLAN_20]
+      | Subnet: 192.168.20.0/24
+      |
+[MGT_VLAN_30]
+      | Subnet: 192.168.30.0/24
+      |
+[Guest_VLAN_40]
+      | Subnet: 192.168.40.0/24
+      |
+[VPN_VLAN_50]
+      | Subnet: 192.168.50.0/24
+      |
+[WAN_VPN]
 
 
 In this updated representation:

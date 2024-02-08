@@ -21,8 +21,13 @@
 
 ## Interfaces Configuration
 
-- Document settings for each network interface, including WAN, LAN, and any additional interfaces.
-- Include details like IP addresses, subnet masks, and any VLAN configurations.
+
+In this updated representation:
+- Subnet information is added below each interface.
+- The WAN subnet is labeled as "Public" to indicate it's a public IP space.
+- Subnet masks are assumed to be /24 for simplicity, but you can adjust them based on your actual network requirements.
+- Lines still represent the connections between the interfaces.
+
 
 ## Firewall Rules
 

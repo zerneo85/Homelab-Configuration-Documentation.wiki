@@ -20,44 +20,32 @@
 - Note the WAN and LAN IP addresses and subnet masks.
 
 ## Interfaces Configuration
-           [WAN]
-       ---------
-      |         |
-      | Subnet: |
-      |  Public |
-      |         |
-      ---------
-        |
-        |
+
 [WAN_VLAN_300]
       | Subnet: VLAN 300
       |
- [LAN] ---------------
-      | Subnet: Internal
-      |
+[LAN] 
+      | Subnet: 10.100.1.0/24
+      | Untagged
 [Home_VLAN_10]
-      | Subnet: 192.168.10.0/24
-      |
+      | Subnet: 10.10.1.0/24
+      | Tagged
 [IoT_VLAN_20]
-      | Subnet: 192.168.20.0/24
-      |
+      | Subnet: 10.20.1.0/24
+      | Tagged
 [MGT_VLAN_30]
-      | Subnet: 192.168.30.0/24
-      |
+      | Subnet: 10.30.1.0/24
+      | Tagged
 [Guest_VLAN_40]
-      | Subnet: 192.168.40.0/24
-      |
+      | Subnet: 10.40.1.0/24
+      | Tagged
 [VPN_VLAN_50]
-      | Subnet: 192.168.50.0/24
-      |
+      | Subnet: 10.50.1.0/24
+      | Tagged
 [WAN_VPN]
+      | Subnet: 10.6.1.0/24
+      | Tagged
 
-
-In this updated representation:
-- Subnet information is added below each interface.
-- The WAN subnet is labeled as "Public" to indicate it's a public IP space.
-- Subnet masks are assumed to be /24 for simplicity, but you can adjust them based on your actual network requirements.
-- Lines still represent the connections between the interfaces.
 
 
 ## Firewall Rules

@@ -92,27 +92,31 @@
 - If VPNs are configured, document the type (OpenVPN, IPSec, etc.).
 - Include settings such as authentication methods, encryption algorithms, and tunnel endpoints.
 
-# Important document for setup WireGuard selective routing to external vpn endpoint
+### Important document for setup WireGuard selective routing to external vpn endpoint
 PLEASE READ THIS DOCUMENT BECAUSE IT HAS BEEN MY MAIN GUIDE FOR SETTING UP VPN
 [Wireguard selective routing](https://docs.opnsense.org/manual/how-tos/wireguard-selective-routing.html)
 
 
-# Setup VPN Provider
+### Setup VPN Provider Menu
 ![Surf_VPN_Menu](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/Surf_VPN_Menu.png)
 ![Surf_VPN_Key_Pair_Menu](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/Surf_VPN_Key_Pair_Menu.png)
+
+### Create public endpoint and generate keys for Wireguard peer
 ![Surf_VPN_Key_Pairs_Generate](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/Surf_VPN_Key_Pairs_Generate.png)
 ![Surf_VPN_Key_Pair_Location](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/Surf_VPN_Key_Pair_Location.png)
 ![Surf_VPN_Key_Pairs_Public](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/Surf_VPN_Key_Pairs_Public.png)
 ![Surf_VPN_Key_Pairs_Generated_Download_Config](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/Surf_VPN_Key_Pairs_Generated_Download_Config.png)
 ![Surf_VPN_Key_Pairs_Configured_Config_File](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/Surf_VPN_Key_Pairs_Configured_Config_File.png)
+
+### Upload public key from Wireguard instance to VPN provider
 ![Surf_VPN_Key_Pairs_Upload_Name](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/Surf_VPN_Key_Pairs_Upload_Name.png)
 
 
 
-# Setup Wireguard Instance
+### Setup Wireguard Instance
 ![WG_Instance_Surf](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/WG_Instance_Surf.png)
 
-# Setup Wireguard Instance
+### Setup Wireguard Peer
 ![WG_Peers_Surf_NL](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/WG_Peers_Surf_NL.png)
 
 
@@ -149,13 +153,13 @@ PLEASE READ THIS DOCUMENT BECAUSE IT HAS BEEN MY MAIN GUIDE FOR SETTING UP VPN
 ## Troubleshooting Information
 
 - Include information about where to find logs or other diagnostic tools.
-# Public IP VPN
+### Public IP VPN
 ![TS_Get_public_IP](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/TS_Get_public_IP.png)
 
-# Ping and nslookup VPN
+### Ping and nslookup VPN
 ![TS_Get_Ping_NSlookup](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/TS_Get_Ping_NSlookup.png)
 
-# Traceroute VPN
+### Traceroute VPN
 ![TS_Get_Traceroute](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/TS_Get_Traceroute.png)
 
 

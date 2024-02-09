@@ -74,7 +74,7 @@
 - Specify source and destination IP addresses, ports, and protocols.
 # Firewall Rule Interface VPN
 ![OPN_Firewall_Rule_VPN_In](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/OPN_Firewall_Rule_VPN_In.png)
-![OPN_Firewall_Rules_VPN](https://github.com/zerneo85/Homelab-Configuration-DocuOPN_Firewall_Rules_Floatingn/images/OPN_Firewall_Rules_VPN.png)
+![OPN_Firewall_Rules_VPN](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main//images/OPN_Firewall_Rules_VPN.png)
 
 # Firewall Rule Interface Floating
 ![OPN_Firewall_Rules_Floating](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/OPN_Firewall_Rules_Floating.png)

@@ -86,6 +86,9 @@
 ## NAT (Network Address Translation)
 
 - Document any NAT configurations, including Port Forwarding or 1:1 NAT mappings.
+### Nat rule for Surf_NL outgoing traffic
+![OPN_Firewall_NAT_Surf_NL](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/OPN_Firewall_NAT_Surf_NL.png)
+
 
 ## VPN Configuration
 

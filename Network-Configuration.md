@@ -92,6 +92,10 @@
 - If VPNs are configured, document the type (OpenVPN, IPSec, etc.).
 - Include settings such as authentication methods, encryption algorithms, and tunnel endpoints.
 
+# Important document for setup WireGuard selective routing to external vpn endpoint
+PLEASE READ THIS DOCUMENT BECAUSE IT HAS BEEN MY MAIN GUIDE FOR SETTING UP VPN
+[Wireguard selective routing](https://docs.opnsense.org/manual/how-tos/wireguard-selective-routing.html)
+
 
 # Setup VPN Provider
 ![Surf_VPN_Menu](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/Surf_VPN_Menu.png)

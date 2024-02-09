@@ -8,10 +8,10 @@
 ## OPNsense Hardware/VM Details
 
 - Document the specifications of the hardware or virtual machine where OPNsense is installed.
-![Hardware Specs](https://github.com/zerneo85/Homelab-Configuration-Documentation/raw/branch/images/OPN_VM_Specs.png)
-
 ![Hardware Specs](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/OPN_VM_Specs.png)
 
+## OPNsense Firmware
+![Firmware](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/OPN_Firmware.png)
 
 ## Access Information
 
@@ -57,15 +57,31 @@
   - Subnet: 10.50.1.0/24
   - Gateway: 10.50.1.1
   - DNS: 10.50.1.3
-- WAN_VPN
-  - Subnet: 10.100.1.0/24
-  - Gateway: 10.100.1.1
+- WAN_Surf_NL
+  - Subnet: 10.14.0.2/16
+  - Gateway: 10.14.0.1
+
+![OPN_Interfaces_WAN_Surf_NL](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/OPN_Interfaces_WAN_Surf_NL.png)
+
+
+## Gateways
+![OPN_Gateways_WAN_Surf_NL](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/OPN_Gateways_WAN_Surf_NL.png)
 
 
 ## Firewall Rules
 
 - List the configured firewall rules for each interface.
 - Specify source and destination IP addresses, ports, and protocols.
+# Firewall Rule Interface VPN
+![OPN_Firewall_Rule_VPN_In](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/OPN_Firewall_Rule_VPN_In.png)
+![OPN_Firewall_Rules_VPN](https://github.com/zerneo85/Homelab-Configuration-DocuOPN_Firewall_Rules_Floatingn/images/OPN_Firewall_Rules_VPN.png)
+
+# Firewall Rule Interface Floating
+![OPN_Firewall_Rules_Floating](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/OPN_Firewall_Rules_Floating.png)
+![OPN_Firewall_Rules_Floating_Outbound](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/OPN_Firewall_Rules_Floating_Outbound.png)
+
+
+
 
 ## NAT (Network Address Translation)
 
@@ -75,6 +91,26 @@
 
 - If VPNs are configured, document the type (OpenVPN, IPSec, etc.).
 - Include settings such as authentication methods, encryption algorithms, and tunnel endpoints.
+
+
+# Setup VPN Provider
+![Surf_VPN_Menu](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/Surf_VPN_Menu.png)
+![Surf_VPN_Key_Pair_Menu](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/Surf_VPN_Key_Pair_Menu.png)
+![Surf_VPN_Key_Pairs_Generate](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/Surf_VPN_Key_Pairs_Generate.png)
+![Surf_VPN_Key_Pair_Location](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/Surf_VPN_Key_Pair_Location.png)
+![Surf_VPN_Key_Pairs_Public](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/Surf_VPN_Key_Pairs_Public.png)
+![Surf_VPN_Key_Pairs_Generated_Download_Config](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/Surf_VPN_Key_Pairs_Generated_Download_Config.png)
+![Surf_VPN_Key_Pairs_Configured_Config_File](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/Surf_VPN_Key_Pairs_Configured_Config_File.png)
+![Surf_VPN_Key_Pairs_Upload_Name](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/Surf_VPN_Key_Pairs_Upload_Name.png)
+
+
+
+# Setup Wireguard Instance
+![WG_Instance_Surf](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/WG_Instance_Surf.png)
+
+# Setup Wireguard Instance
+![WG_Peers_Surf_NL](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/WG_Peers_Surf_NL.png)
+
 
 ## DNS and DHCP
 
@@ -109,6 +145,17 @@
 ## Troubleshooting Information
 
 - Include information about where to find logs or other diagnostic tools.
+# Public IP VPN
+![TS_Get_public_IP](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/TS_Get_public_IP.png)
+
+# Ping and nslookup VPN
+![TS_Get_Ping_NSlookup](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/TS_Get_Ping_NSlookup.png)
+
+# Traceroute VPN
+![TS_Get_Traceroute](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/TS_Get_Traceroute.png)
+
+
+
 
 ## Security Measures
 

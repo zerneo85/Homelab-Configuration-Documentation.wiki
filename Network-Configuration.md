@@ -8,6 +8,9 @@
 ## OPNsense Hardware/VM Details
 
 - Document the specifications of the hardware or virtual machine where OPNsense is installed.
+![Hardware Specs](https://github.com/zerneo85/Homelab-Configuration-Documentation/raw/branch/images/OPN_VM_Specs.png)
+
+
 
 ## Access Information
 

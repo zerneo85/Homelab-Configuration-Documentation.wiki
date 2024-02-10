@@ -91,15 +91,17 @@
 
 
 ## VPN Configuration
+I have setup 2 types of VPN but for both i have choosen WireGuard as underlying technology:
+- Split Tunnel Site to Site with a VPN provider
+ - Connected to a couple of countries like NL and Greece
+- Remote access to Homelab
 
-- If VPNs are configured, document the type (OpenVPN, IPSec, etc.).
-- Include settings such as authentication methods, encryption algorithms, and tunnel endpoints.
-
-### Important document for setup WireGuard selective routing to external vpn endpoint
+#### Important document for setup WireGuard selective routing to external vpn endpoint
 PLEASE READ THIS DOCUMENT BECAUSE IT HAS BEEN MY MAIN GUIDE FOR SETTING UP VPN
 [Wireguard selective routing](https://docs.opnsense.org/manual/how-tos/wireguard-selective-routing.html)
 
 
+#### Split Tunnel Site to Site with a VPN provider
 ### Setup VPN Provider Menu
 ![Surf_VPN_Menu](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/Surf_VPN_Menu.png)
 ![Surf_VPN_Key_Pair_Menu](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/Surf_VPN_Key_Pair_Menu.png)
@@ -156,13 +158,15 @@ PLEASE READ THIS DOCUMENT BECAUSE IT HAS BEEN MY MAIN GUIDE FOR SETTING UP VPN
 ## Troubleshooting Information
 
 - Include information about where to find logs or other diagnostic tools.
-### Public IP VPN
+
+### Troubleshooting VPN 
+#### Public IP VPN
 ![TS_Get_public_IP](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/TS_Get_public_IP.png)
 
-### Ping and nslookup VPN
+#### Ping and nslookup VPN
 ![TS_Get_Ping_NSlookup](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/TS_Get_Ping_NSlookup.png)
 
-### Traceroute VPN
+#### Traceroute VPN
 ![TS_Get_Traceroute](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/TS_Get_Traceroute.png)
 
 

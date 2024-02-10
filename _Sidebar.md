@@ -3,3 +3,7 @@
 ## [[Home]]
 ### - [[Future-Plans]]
 ## [[Server-Specifications]]
+## [[Server-Setup]]
+## [[Network-Configuration]]
+## [[Security-Measures]]
+## [[Troubleshooting]]

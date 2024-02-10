@@ -1,6 +1,6 @@
-## Server Specifications
+# Server Specifications
 
-### Hardware:
+## Hardware:
 
 - **Server Model**: PowerEdge R430
 - **Processor**: Intel Xeon E5-2640 v4 2.4GHz
@@ -27,7 +27,7 @@ DVD+/-RW SATA Internal | 1
 135W Heatsink | 1
 
 
-### Networking:
+## Networking:
 
 - **Router**: OPNSense virtual router
 - **Switch**: Ubiquiti UniFi USW-Lite-16-PoE 

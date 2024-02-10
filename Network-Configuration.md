@@ -1,29 +1,29 @@
-# OPNsense Configuration
+**OPNsense Configuration**
 
-## Network Topology
+# Network Topology
 
 - Diagram your network topology, illustrating the connection points, devices, and their relationships.
 - Include WAN, LAN, DMZ, and any other network segments.
 
-## OPNsense Hardware/VM Details
+# OPNsense Hardware/VM Details
 
 - Document the specifications of the hardware or virtual machine where OPNsense is installed.
 ![Hardware Specs](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/OPN_VM_Specs.png)
 
-## OPNsense Firmware
+# OPNsense Firmware
 ![Firmware](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/OPN_Firmware.png)
 
-## Access Information
+# Access Information
 
 - Document the login credentials for accessing the OPNsense web interface.
 - Specify whether you're using the default ports or if any custom ports are configured.
 
-## Basic Configuration
+# Basic Configuration
 
 - Record the basic settings, such as hostname, domain, and timezone.
 - Note the WAN and LAN IP addresses and subnet masks.
 
-## Interfaces Configuration
+# Interfaces Configuration
 - WAN
   - VLAN 300
   - Subnet:
@@ -64,44 +64,44 @@
 ![OPN_Interfaces_WAN_Surf_NL](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/OPN_Interfaces_WAN_Surf_NL.png)
 
 
-## Gateways
+# Gateways
 ![OPN_Gateways_WAN_Surf_NL](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/OPN_Gateways_WAN_Surf_NL.png)
 
 
-## Firewall Rules
+# Firewall Rules
 
 - List the configured firewall rules for each interface.
 - Specify source and destination IP addresses, ports, and protocols.
-### Firewall Rule Interface VPN
+## Firewall Rule Interface VPN
 ![OPN_Firewall_Rule_VPN_In](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/OPN_Firewall_Rule_VPN_In.png)
 ![OPN_Firewall_Rules_VPN](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main//images/OPN_Firewall_Rules_VPN.png)
 
-### Firewall Rule Interface Floating
+## Firewall Rule Interface Floating
 ![OPN_Firewall_Rules_Floating](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/OPN_Firewall_Rules_Floating.png)
 ![OPN_Firewall_Rules_Floating_Outbound](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/OPN_Firewall_Rules_Floating_Outbound.png)
 
 
 
 
-## NAT (Network Address Translation)
+# NAT (Network Address Translation)
 
 - Document any NAT configurations, including Port Forwarding or 1:1 NAT mappings.
-### Nat rule for Surf_NL outgoing traffic
+## Nat rule for Surf_NL outgoing traffic
 ![OPN_Firewall_NAT_Surf_NL](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/OPN_Firewall_NAT_Surf_NL.png)
 
 
-## VPN Configuration
+# VPN Configuration
 I have setup 2 types of VPN but for both i have choosen WireGuard as underlying technology:
-- Split Tunnel Site to Site with a VPN provider
+- Split Tunnel / Selective Routing Site to Site with a VPN provider
  - Connected to a couple of countries like NL and Greece
 - Remote access to Homelab
 
-#### Important document for setup WireGuard selective routing to external vpn endpoint
+
+## Split Tunnel / Selective Routing Site to Site with a VPN provider
 PLEASE READ THIS DOCUMENT BECAUSE IT HAS BEEN MY MAIN GUIDE FOR SETTING UP VPN
 [Wireguard selective routing](https://docs.opnsense.org/manual/how-tos/wireguard-selective-routing.html)
 
 
-#### Split Tunnel Site to Site with a VPN provider
 ### Setup VPN Provider Menu
 ![Surf_VPN_Menu](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/Surf_VPN_Menu.png)
 ![Surf_VPN_Key_Pair_Menu](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/Surf_VPN_Key_Pair_Menu.png)
@@ -117,7 +117,6 @@ PLEASE READ THIS DOCUMENT BECAUSE IT HAS BEEN MY MAIN GUIDE FOR SETTING UP VPN
 ![Surf_VPN_Key_Pairs_Upload_Name](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/Surf_VPN_Key_Pairs_Upload_Name.png)
 
 
-
 ### Setup Wireguard Instance
 ![WG_Instance_Surf](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/WG_Instance_Surf.png)
 
@@ -125,58 +124,58 @@ PLEASE READ THIS DOCUMENT BECAUSE IT HAS BEEN MY MAIN GUIDE FOR SETTING UP VPN
 ![WG_Peers_Surf_NL](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/WG_Peers_Surf_NL.png)
 
 
-## DNS and DHCP
+# DNS and DHCP
 
 - Document the DNS server settings.
 - Include DHCP configurations for LAN or other interfaces.
 
-## Services
+# Services
 
 - List and document enabled services like DHCP, DNS, NTP, etc.
 
-## Captive Portal
+# Captive Portal
 
 - If you're using Captive Portal for guest network access, document its configuration.
 
-## Logging and Monitoring
+# Logging and Monitoring
 
 - Specify the log settings and where logs are stored.
 - Document any monitoring tools or settings in use.
 
-## Packages/Plugins
+# Packages/Plugins
 
 - If you have installed any additional packages or plugins, document them and their configurations.
 
-## High Availability
+# High Availability
 
 - Document any configurations related to high availability if you have a redundant setup.
 
-## Backups
+# Backups
 
 - Describe the backup strategy in place for OPNsense configurations.
 
-## Troubleshooting Information
+# Troubleshooting Information
 
 - Include information about where to find logs or other diagnostic tools.
 
-### Troubleshooting VPN 
-#### Public IP VPN
+## Troubleshooting VPN 
+### Public IP VPN
 ![TS_Get_public_IP](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/TS_Get_public_IP.png)
 
-#### Ping and nslookup VPN
+### Ping and nslookup VPN
 ![TS_Get_Ping_NSlookup](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/TS_Get_Ping_NSlookup.png)
 
-#### Traceroute VPN
+### Traceroute VPN
 ![TS_Get_Traceroute](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/TS_Get_Traceroute.png)
 
 
 
 
-## Security Measures
+# Security Measures
 
 - Detail any security measures implemented, such as intrusion detection or prevention systems.
 
-## Notes and Considerations
+# Notes and Considerations
 
 - Add any additional notes, special configurations, or considerations.
 

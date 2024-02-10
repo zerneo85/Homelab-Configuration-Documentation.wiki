@@ -1,9 +1,9 @@
-# Overview
+**Overview**
 
-## [[Home]]
-### - [[Future-Plans]]
-## [[Server-Specifications]]
-## [[Server-Setup]]
-## [[Network-Configuration]]
-## [[Security-Measures]]
-## [[Troubleshooting]]
+# [[Home]]
+## - [[Future-Plans]]
+# [[Server-Specifications]]
+# [[Server-Setup]]
+# [[Network-Configuration]]
+# [[Security-Measures]]
+# [[Troubleshooting]]

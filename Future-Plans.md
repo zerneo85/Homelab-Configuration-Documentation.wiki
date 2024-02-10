@@ -1,4 +1,4 @@
-## Future Plans
+# Future Plans
 
 Stay tuned for upcoming improvements and expansions to the HomeLab Server.
 

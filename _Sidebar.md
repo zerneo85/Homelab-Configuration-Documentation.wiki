@@ -1,5 +1,5 @@
 # Overview
 
-##  - [[Home]]
-### - [[Future-Plans]]
-##  - [[Server-Specifications]]
+## [[Home]]
+### [[Future-Plans]]
+## [[Server-Specifications]]

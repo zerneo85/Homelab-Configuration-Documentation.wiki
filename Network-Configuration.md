@@ -1,4 +1,4 @@
-# OPNsense Configuration Documentation
+# OPNsense Configuration
 
 ## Network Topology
 
@@ -72,11 +72,11 @@
 
 - List the configured firewall rules for each interface.
 - Specify source and destination IP addresses, ports, and protocols.
-# Firewall Rule Interface VPN
+### Firewall Rule Interface VPN
 ![OPN_Firewall_Rule_VPN_In](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/OPN_Firewall_Rule_VPN_In.png)
 ![OPN_Firewall_Rules_VPN](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main//images/OPN_Firewall_Rules_VPN.png)
 
-# Firewall Rule Interface Floating
+### Firewall Rule Interface Floating
 ![OPN_Firewall_Rules_Floating](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/OPN_Firewall_Rules_Floating.png)
 ![OPN_Firewall_Rules_Floating_Outbound](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/OPN_Firewall_Rules_Floating_Outbound.png)
 

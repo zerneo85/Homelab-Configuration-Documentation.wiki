@@ -2,10 +2,12 @@
 
 ### Hardware:
 
-- **Server Model**: [Enter server model]
-- **Processor**: [Specify CPU model and cores]
-- **Memory**: [Specify RAM capacity]
-- **Storage**: [Specify storage configuration]
+- **Server Model**: PowerEdge R430
+- **Processor**: Intel Xeon E5-2640 v4 2.4GHz
+- **Memory**: 128 GB
+- **Storage**: 6 TB, Raid1 1TB / ZFS Pool 2 TB
+
+See details below
 
 Description | Amount
 ----------- | -----------

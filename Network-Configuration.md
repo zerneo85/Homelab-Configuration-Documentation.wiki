@@ -21,7 +21,7 @@
 - ClouDNS is used as external Domain Registar and for hosting of the public DNS records
 - ClouDNS offers a amazing API that can be used to configure DNS challange certificate requests from let's encrypt
 - Below you can find the documentation how to integrate ClouDNS in several services
-<a href="https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/documents/Setup-ClouDNS-Provider.pdf"></a>
+[ClouDNS-Setup](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/documents/Setup-ClouDNS-Provider.pdf)
 
 # Interfaces Configuration
 - WAN

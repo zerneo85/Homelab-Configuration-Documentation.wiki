@@ -31,4 +31,6 @@ DVD+/-RW SATA Internal | 1
 
 - **Router**: OPNSense virtual router
 - **Switch**: Ubiquiti UniFi USW-Lite-16-PoE 
+- **AP**: Ubiquiti U6 Pro
 - **ISP**: Odido and as VPN Surfshark
+- **Domain**: ClouDNS

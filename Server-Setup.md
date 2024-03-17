@@ -6,11 +6,9 @@
 
 
 ## Services and Applications:
+For servers and network see screenshot below
+![NTW-Servers-Network.png](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/NTW-Servers-Network.png)
 
-- **Web Server**: [Specify web server software and version]
-- **Database Server**: [Specify database server software and version]
-- **Containerization**: [Specify containerization platform]
-- **Monitoring Tools**: [Specify monitoring tools used]
 
 For services and Applications see screenshot below
 ![DH-OverviewServices](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/DH-OverviewServices.png)

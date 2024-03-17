@@ -1,9 +1,7 @@
 **OPNsense Configuration**
 
 # Network Topology
-
-- Diagram your network topology, illustrating the connection points, devices, and their relationships.
-- Include WAN, LAN, DMZ, and any other network segments.
+![NTW-Servers-Network.png](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/NTW-Servers-Network.png)
 
 # OPNsense Hardware/VM Details
 
@@ -18,10 +16,12 @@
 - Document the login credentials for accessing the OPNsense web interface.
 - Specify whether you're using the default ports or if any custom ports are configured.
 
-# Basic Configuration
 
-- Record the basic settings, such as hostname, domain, and timezone.
-- Note the WAN and LAN IP addresses and subnet masks.
+# Domain Configuration
+- ClouDNS is used as external Domain Registar and for hosting of the public DNS records
+- ClouDNS offers a amazing API that can be used to configure DNS challange certificate requests from let's encrypt
+- Below you can find the documentation how to integrate ClouDNS in several services
+<a href="https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/documents/Setup-ClouDNS-Provider.pdf"></a>
 
 # Interfaces Configuration
 - WAN
@@ -57,6 +57,11 @@
   - Subnet: 10.50.1.0/24
   - Gateway: 10.50.1.1
   - DNS: 10.50.1.3
+- SEC
+  - VLAN 60
+  - Subnet: 10.60.1.0/24
+  - Gateway: 10.60.1.1
+  - DNS: 8.8.8.8
 - WAN_Surf_NL
   - Subnet: 10.14.0.2/16
   - Gateway: 10.14.0.1
@@ -67,24 +72,24 @@
 # Gateways
 ![OPN_Gateways_WAN_Surf_NL](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/OPN_Gateways_WAN_Surf_NL.png)
 
+# Aliases
+- All firewall rules and other configurations are based on Aliases.
+![OPN_Firewall_Rules_Floating](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/OPN_Aliases.png)
+
 
 # Firewall Rules
+![OPN_Firewall_Rules](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/OPN_Firewall_Rules_Floating.png)
 
-- List the configured firewall rules for each interface.
-- Specify source and destination IP addresses, ports, and protocols.
 ## Firewall Rule Interface VPN
 ![OPN_Firewall_Rule_VPN_In](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/OPN_Firewall_Rule_VPN_In.png)
 ![OPN_Firewall_Rules_VPN](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main//images/OPN_Firewall_Rules_VPN.png)
 
-## Firewall Rule Interface Floating
-![OPN_Firewall_Rules_Floating](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/OPN_Firewall_Rules_Floating.png)
+## Firewall Rule Interface VPN Floating
+![OPN_Firewall_Rules_Floating_VPN](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/OPN_Firewall_Rules_Floating_VPN.png)
 ![OPN_Firewall_Rules_Floating_Outbound](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/OPN_Firewall_Rules_Floating_Outbound.png)
 
 
-
-
 # NAT (Network Address Translation)
-
 - Document any NAT configurations, including Port Forwarding or 1:1 NAT mappings.
 ## Nat rule for Surf_NL outgoing traffic
 ![OPN_Firewall_NAT_Surf_NL](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/OPN_Firewall_NAT_Surf_NL.png)
@@ -123,22 +128,13 @@ PLEASE READ THIS DOCUMENT BECAUSE IT HAS BEEN MY MAIN GUIDE FOR SETTING UP VPN
 ### Setup Wireguard Peer
 ![WG_Peers_Surf_NL](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/WG_Peers_Surf_NL.png)
 
-
-
-
-
-# DNS and DHCP
-
-- Document the DNS server settings.
-- Include DHCP configurations for LAN or other interfaces.
-
 # Services
 
-- List and document enabled services like DHCP, DNS, NTP, etc.
+- Enabled services DHCP, DNS, NTP, NGinx, Universal Plug and Play
 
 # Captive Portal
 
-- If you're using Captive Portal for guest network access, document its configuration.
+- As captive portal the UniFi Controller is used
 
 # Logging and Monitoring
 
@@ -147,15 +143,21 @@ PLEASE READ THIS DOCUMENT BECAUSE IT HAS BEEN MY MAIN GUIDE FOR SETTING UP VPN
 
 # Packages/Plugins
 
-- If you have installed any additional packages or plugins, document them and their configurations.
+- ACME
+- Chrony
+- CrowdSec
+- Intrusion Detection
+- Nginx
+- Universal Plug and Play
 
 # High Availability
 
-- Document any configurations related to high availability if you have a redundant setup.
+- Not setup
 
 # Backups
 
-- Describe the backup strategy in place for OPNsense configurations.
+- Before every upgrade a snapshot is created in Proxmox
+- Every change in configuration is saved to Google Drive
 
 # Troubleshooting Information
 
@@ -163,11 +165,10 @@ PLEASE READ THIS DOCUMENT BECAUSE IT HAS BEEN MY MAIN GUIDE FOR SETTING UP VPN
 
 
 # Security Measures
-
-- Detail any security measures implemented, such as intrusion detection or prevention systems.
+- Implementation of GeopIP Block
+- Implementation of CrowdSec
+- Implementation of Intrusion Detection
+- Implementation of Firewall rules that are loaded with IP adresses from Spamhouse, CrowdSec, and my own collection of IP to block
 
 # Notes and Considerations
-
 - Add any additional notes, special configurations, or considerations.
-
-Ensure that your documentation is clear, up-to-date, and includes any relevant changes or updates to your OPNsense configuration. Regularly review and update the documentation as your network evolves.

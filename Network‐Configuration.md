@@ -1,6 +1,4 @@
-**OPNsense Configuration**
-
-# Network Topology
+# ATechnical Network Topology
 ![NTW-Servers-Network.png](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/NTW-Servers-Network.png)
 
 # OPNsense Hardware/VM Details

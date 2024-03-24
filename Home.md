@@ -4,9 +4,7 @@ Welcome to the documentation for my HomeLab Server! This guide provides insights
 
 Feel free to contribute to this documentation and share your insights! Together, we can make the HomeLab Server a hub of innovation and exploration. Happy homelabbing! 🚀
 
-AI Generated video about homelab
-<video controls src="https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/BuildYourSmartHomeServerToday!.mp4" title="AI Generated video about homelab"></video>
-![alt text](images/BuildYourSmartHomeServerToday!.gif)
+![AI Generated video about homelab](images/BuildYourSmartHomeServerToday!.gif)
 
 ![HL-AI1.jpg](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/HL-AI1.jpg)
 

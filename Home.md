@@ -9,3 +9,8 @@ Feel free to contribute to this documentation and share your insights! Together,
 ![HL-AI1.jpg](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/HL-AI1.jpg)
 
 ![HL-AI2.jpg](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/images/HL-AI2.jpg)
+
+
+DISCLAIMER
+
+ALL SCRIPTS, CONFIGURATIONS, AND SETTINGS PROVIDED IN THIS REPOSITORY ARE FOR EDUCATIONAL PURPOSES ONLY. USE THEM AT YOUR OWN RISK. THE AUTHOR ASSUMES NO RESPONSIBILITY OR LIABILITY FOR ANY ERRORS, ISSUES, OR DAMAGES THAT MAY ARISE FROM USING THESE MATERIALS.

@@ -4,6 +4,8 @@
 ## Technitium
 ## Adguard
 ## Fan Control and Monitoring Script
+### Script
+[Script](https://github.com/zerneo85/Homelab-Configuration-Documentation/blob/main/scripts/manage_monitor_rpm_temp_with_pwm.sh)
 
 ### Overview
 
@@ -91,3 +93,4 @@ The script logs all actions, including RPM, temperature, fan speed adjustments, 
 
 # Example cron job running every 5 minutes
 */5 * * * * /var/scripts/manage_monitor_rpm_temp_with_pwm.sh
+
